@@ -1,0 +1,32 @@
+{
+  "name": "space-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^1.5.1",
+    "axios": "^1.6.3",
+    "date-fns": "^2.22.1",
+    "fastify": "^3.17.0",
+    "js-cookie": "^2.2.1",
+    "next": "^14.0.4",
+    "react": "^18",
+    "react-bootstrap": "^1.6.1",
+    "react-dom": "^18",
+    "react-hook-form": "^7.8.1",
+    "react-multi-carousel": "^2.6.2",
+    "react-query": "^3.16.0",
+    "react-redux": "^7.2.4",
+    "react-select": "^4.3.1",
+    "react-slick": "^0.28.1",
+    "react-toast-notifications": "^2.4.4",
+    "slick-carousel": "^1.8.1",
+    "sweetalert2": "^11.0.17",
+    "swr": "^0.5.6",
+    "underscore": "^1.13.1"
+  }
+}
